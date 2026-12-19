@@ -1,0 +1,10 @@
+streamlit>=1.40,<2
+groq>=0.13,<2
+chromadb>=0.5.23,<2
+sentence-transformers>=3.3,<6
+torch>=2.3,<3
+pypdf>=5,<7
+python-docx>=1.1,<2
+bcrypt>=4.2,<6
+sqlalchemy>=2.0,<3
+pytest>=8,<10
